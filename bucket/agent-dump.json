@@ -1,12 +1,12 @@
 {
-  "version": "1.2.14",
+  "version": "1.3.0",
   "description": "Export and search AI coding assistant sessions",
   "homepage": "https://github.com/xingkaixin/agent-dump",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/xingkaixin/agent-dump/releases/download/v1.2.14/agent-dump-win32-x64.exe#/agent-dump.exe",
-      "hash": "d1cf968ed1596e51afa77e912559a485d4cd387601a0c5d0691378c4244d7190"
+      "url": "https://github.com/xingkaixin/agent-dump/releases/download/v1.3.0/agent-dump-win32-x64.exe#/agent-dump.exe",
+      "hash": "eeacc4973945c75e259644b3a1b371447d638a34ffe9700c94e540f7b0fbca2d"
     }
   },
   "bin": "agent-dump.exe"
