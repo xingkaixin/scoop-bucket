@@ -1,12 +1,12 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "description": "Browse local AI coding sessions",
   "homepage": "https://codesesh.xingkaixin.me",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/xingkaixin/codesesh/releases/download/v1.6.1/codesesh-1.6.1-x86_64-pc-windows-msvc.tar.gz",
-      "hash": "8de2bf219b872fc36bc3ed30b3ab6e604bea9ea8619c27bb82b7f15c14be7fec"
+      "url": "https://github.com/xingkaixin/codesesh/releases/download/v1.6.2/codesesh-1.6.2-x86_64-pc-windows-msvc.tar.gz",
+      "hash": "961bee5a01e0279a423af38d00f87be7aafce06f21f0e49563330b460ddc6253"
     }
   },
   "bin": "codesesh.exe"
